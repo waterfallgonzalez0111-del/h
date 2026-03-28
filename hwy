@@ -1,0 +1,2 @@
+getgenv().fov = 110;
+loadstring(game:HttpGet("https://raw.githubusercontent.com/sneekygoober/Da-Hood-Silent-Aim-Script/refs/heads/main/main.luau"))();
